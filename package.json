@@ -59,7 +59,7 @@
   "dependencies": {
     "@discordjs/collection": "^1.1.0",
     "tslib": "^2.4.0",
-    "undici": "^5.10.0",
+    "undici": "^7.18.2",
     "ws": "^8.8.1"
   },
   "engines": {
